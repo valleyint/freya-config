@@ -62,16 +62,17 @@
 
 "Mod+D" = "workspace-set-layout:dwindle"
 "Mod+Z" = "workspace-set-layout:scrolling"
+"Mod+X" = "workspace-set-layout:master"
 
-"XF86AudioRaiseVolume" = {allow-when-locked=true, action =  "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0" }
-"XF86AudioLowerVolume" = {allow-when-locked=true, action =  "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-" }
-"XF86AudioMute" = {allow-when-locked=true, action =  "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle" }
-"XF86AudioMicMute" = {allow-when-locked=true, action =  "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle" }
+"XF86AudioRaiseVolume" = {action =  "spawn:noctalia msg volume-up 5" , allow_when_locked = true}
+"XF86AudioLowerVolume" = {action =  "spawn:noctalia msg volume-down 5" , allow_when_locked = true}
+"XF86AudioMute" = {action =  "spawn:noctalia msg volume-mute" , allow_when_locked = true}
+"XF86AudioMicMute" = {action =  "spawn:noctalia msg mic-mute" , allow_when_locked = true}
 
 "XF86AudioPlay" = "spawn:playerctl play-pause"
 "XF86AudioNext" = "spawn:playerctl next"
 "XF86AudioPrev" = "spawn:playerctl previous"
 
 # Brightness
-"XF86MonBrightnessUp" = "spawn:brightnessctl set +5%"
-"XF86MonBrightnessDown" = "spawn:brightnessctl set 5%-"
+"XF86MonBrightnessUp" = "spawn: noctalia msg brightness-up 5"
+"XF86MonBrightnessDown" = "spawn: noctalia msg brightness-down 5"

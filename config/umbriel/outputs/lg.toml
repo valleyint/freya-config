@@ -1,5 +1,5 @@
 #TODO
-[output.eDP-1]
+[output.HDMI-A-1]
 mode = "2880x1864@59.999"
 position = [0, 0]
 scale = 2.0

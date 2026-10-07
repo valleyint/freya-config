@@ -7,8 +7,7 @@ scale = 2.0
 #direct_scanout = false
 hdr = "auto"
 #sdr_white = 203
-workspaces = "dynamic"
-min_workspaces = 2 
+workspaces = 9
 workspace_axis = "vertical"
 
 

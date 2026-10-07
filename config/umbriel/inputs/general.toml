@@ -1,6 +1,6 @@
 [input]
 middle_click_paste = true
-window_drag_toggle = "mod"
+window_drag_toggle = "none"
 
 [input.focus]
 follows_mouse = true
