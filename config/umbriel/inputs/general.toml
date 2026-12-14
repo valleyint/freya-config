@@ -3,5 +3,5 @@ middle_click_paste = true
 window_drag_toggle = "none"
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "sloppy"
 

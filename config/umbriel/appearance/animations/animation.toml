@@ -1,0 +1,5 @@
+#TODO
+[animation]
+enabled = true
+duration_ms = 250
+#curve = "spring"

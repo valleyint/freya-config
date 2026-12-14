@@ -13,13 +13,15 @@ files = [
     "./layouts/dwindle.toml",
     "./layouts/general.toml",
 
-    "./appearance/color.toml",
+#    "./appearance/color.toml",
     "./appearance/window.toml",
-    
-]
+    "./windowrules/blur.toml",
+    "./appearance/animations/animation.toml",
+#]
 
-[include.optional]
-files = [
+#    "./windowrules/firefox/firefox.toml",
+#[include]
+#files = [
     # MONITORS
     "./outputs/lg.toml",
     "./outputs/virt.toml",

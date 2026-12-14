@@ -1,15 +1,16 @@
 #TODO
-[output.HDMI-A-1]
-mode = "2880x1864@59.999"
+[output.HDMI-A-3]
+mode = "3840x2160@60.000"
 position = [0, 0]
 scale = 2.0
 #vrr = "fullscreen"
 #tearing = true
 #direct_scanout = false
-hdr = "auto"
+hdr = "fullscreen"
+sdr_transfer = "srgb"
 #sdr_white = 203
-workspaces = "dynamic"
-min_workspaces = 2 
+workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+#min_workspaces = 2 
 workspace_axis = "vertical"
-
+enabled = true
 

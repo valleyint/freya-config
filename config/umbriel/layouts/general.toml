@@ -1,5 +1,5 @@
 [layout]
 gap = 5
-width_presets = [0.5,1]
-
+#width_presets = [0.5,1]
+extent_presets = [0.5,1]
 
