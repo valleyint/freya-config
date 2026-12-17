@@ -1,0 +1,48 @@
+[bar]
+order = ["default"]
+
+[bar.default]
+# Placement & behavior
+position = "left"
+reserve_space = true
+attach_panels = true
+
+# Geometry & spacing
+thickness = 25
+padding = 10
+widget_spacing = 10
+margin_h = 5
+margin_v = 5
+margin_ends = 10
+
+# Appearance
+color = "primary"
+background_opacity = 0.75
+contact_shadow = true
+
+# Capsule styling
+capsule = false
+capsule_border = "primary"
+capsule_opacity = 0.14999999105930328
+
+# Widgets
+start = [
+    "media",
+    "workspaces",
+    "tray",
+    "launcher",
+]
+center = [
+    "cpu",
+    "ram",
+    "temp",
+]
+end = [
+    "notifications",
+    "clipboard",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "session",
+]
+

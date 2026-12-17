@@ -1,0 +1,63 @@
+[desktop_widgets.widget.desktop-widget-0000000000000006]
+box_height = 128.0
+box_width = 256.0
+cx = 1728.0
+cy = 988.0000610351562
+output = "HDMI-A-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+[desktop_widgets.widget.desktop-widget-0000000000000006.settings]
+background = false
+center_text = true
+clock_style = "digital"
+format = "{:%H:%M:%S}"
+
+[desktop_widgets.widget.desktop-widget-0000000000000007]
+box_height = 128.0
+box_width = 240.0
+cx = 1472.0
+cy = 988.0000610351562
+output = "HDMI-A-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "weather"
+
+[desktop_widgets.widget.desktop-widget-0000000000000007.settings]
+background = false
+
+[desktop_widgets.widget.desktop-widget-0000000000000008]
+box_height = 0.0
+box_width = 0.0
+cx = 1689.0
+cy = 92.00000762939453
+output = "HDMI-A-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "media_player"
+
+[desktop_widgets.widget.desktop-widget-0000000000000008.settings]
+background = false
+hide_when_no_media = true
+layout = "horizontal"
+shadow = true
+
+[desktop_widgets.widget.desktop-widget-0000000000000009]
+box_height = 0.0
+box_width = 0.0
+cx = 1686.0
+cy = 364.0000305175781
+output = "HDMI-A-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "fancy_audio_visualizer"
+
+[desktop_widgets.widget.desktop-widget-0000000000000009.settings]
+background = false
+secondary_color = "tertiary"
+visualization_mode = "all"

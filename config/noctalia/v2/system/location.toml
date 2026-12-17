@@ -1,0 +1,10 @@
+[location]
+address = "Jayanagar,Bengaluru,India"
+latitude = 12.916127
+longitude = 77.577208
+
+[weather]
+#address = "Bengaluru,India"
+effects = true
+refresh_minutes = 5
+units = "metric"

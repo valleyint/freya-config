@@ -1,0 +1,5 @@
+[shell]
+lang = "en-US"
+time_format = "{:%H:%M:%S}"
+date_format = "{%d-%m-%Y}"
+

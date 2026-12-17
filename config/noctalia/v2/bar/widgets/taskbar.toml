@@ -1,0 +1,4 @@
+[widget.taskbar]
+colorize_icons = true
+inactive_opacity = 0.75
+only_active_workspace = true

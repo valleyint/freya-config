@@ -1,5 +1,4 @@
 [[window_rule]]
-match.app_id = "^firefox$"
-opacity = 1.0
-blur = true
+match.app_id = "^(firefox|org\\.mozilla\\.firefox)$"
+blur = false
 

@@ -1,0 +1,7 @@
+[shell]
+avatar_path = "../../../../assets/me.jpg"
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+umbriel_audio_provider_enabled = true
+
+

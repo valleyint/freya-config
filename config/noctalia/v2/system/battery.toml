@@ -1,0 +1,5 @@
+[battery.device."/org/freedesktop/UPower/devices/battery_hidpp_battery_0"]
+warning_threshold = 10
+
+[battery.device."/org/freedesktop/UPower/devices/headphones_dev_AC_BF_71_DD_05_5C"]
+warning_threshold = 10

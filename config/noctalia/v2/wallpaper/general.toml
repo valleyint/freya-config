@@ -1,0 +1,12 @@
+[wallpaper]
+directory = "../../../../assets/wallpapers"
+
+transition = [ "fade", "wipe", "zoom", "vortex", "pixel", "melt", "golden" ]
+transition_on_startup = true
+transition_duration = 2000
+
+[wallpaper.default]
+path = "../../../../assets/wallpapers/2.png"
+
+[wallpaper.last]
+path = "../../../../assets/wallpapers/2.png"

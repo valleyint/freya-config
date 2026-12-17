@@ -1,0 +1,3 @@
+[shell]
+external_ip_enabled = true
+show_location = true

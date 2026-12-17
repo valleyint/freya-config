@@ -1,0 +1,16 @@
+[include]
+files = [
+    "./shell",
+    "./bar",
+    "./control_center",
+    "./desktop_widgets",
+    "./dock",
+    "./idle",
+    "./lockscreen",
+    "./notifications",
+    "./plugins",
+    "./system",
+    "./theme",
+    "./wallpaper",
+]
+

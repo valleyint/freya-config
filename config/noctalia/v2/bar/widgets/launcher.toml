@@ -1,0 +1,4 @@
+[widget.launcher]
+color = "primary"
+glyph = "heart"
+use_distro_logo = true

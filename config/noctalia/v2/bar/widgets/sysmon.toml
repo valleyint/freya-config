@@ -1,0 +1,16 @@
+[widget.cpu]
+display = "gauge"
+
+[widget.ram]
+display = "text"
+show_label = false
+stat = "ram_pct"
+
+[widget.sysmon]
+show_value = true
+stat = "disk_pct"
+visualization = "gauge"
+
+[widget.temp]
+display = "gauge"
+show_label = false

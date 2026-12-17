@@ -1,0 +1,7 @@
+[shell]
+font_family = "Jetbrains Mono"
+
+show_close_buttons = false
+
+app_icon_color = "tertiary"
+

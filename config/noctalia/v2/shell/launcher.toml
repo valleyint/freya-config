@@ -1,0 +1,14 @@
+[shell.launcher]
+colorize_icons = true
+
+[shell.launcher.providers.emoji]
+global = true
+
+[shell.launcher.providers.session]
+global = true
+
+[shell.launcher.providers.wallpaper]
+global = true
+
+[shell.launcher.providers.windows]
+global = true

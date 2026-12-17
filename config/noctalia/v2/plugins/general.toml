@@ -1,0 +1,10 @@
+[plugins]
+enabled = [
+    "noctalia/screen_recorder",
+    "noctalia/bongocat",
+    "noctalia/translator",
+    "noctalia/timer",
+    "noctalia/kaomoji",
+    "noctalia/wallhaven",
+    "noctalia/notes",
+]

@@ -1,0 +1,2 @@
+[theme.templates]
+builtin_ids = [ "kitty", "luciole", "umbriel" ]

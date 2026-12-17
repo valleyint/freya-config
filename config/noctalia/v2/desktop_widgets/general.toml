@@ -1,0 +1,17 @@
+[desktop_widgets]
+schema_version = 1
+widget_order = [
+    "desktop-widget-0000000000000001",
+    "desktop-widget-0000000000000003",
+    "desktop-widget-0000000000000004",
+    "desktop-widget-0000000000000005",
+    "desktop-widget-0000000000000006",
+    "desktop-widget-0000000000000007",
+    "desktop-widget-0000000000000008",
+    "desktop-widget-0000000000000009",
+]
+
+[desktop_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true

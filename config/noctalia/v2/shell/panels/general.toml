@@ -1,0 +1,11 @@
+[shell.panel]
+transparency_mode = "soft"
+
+clipboard_placement = "attached"
+control_center_placement = "attached"
+launcher_session_search = true
+open_near_click_clipboard = false
+open_near_click_wallpaper = false
+polkit_placement = "attached"
+session_placement = "centered"
+

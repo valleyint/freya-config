@@ -1,0 +1,7 @@
+[widget.bongocat]
+script = "scripts/bongocat.lua"
+type = "scripted"
+
+[widget.screen_recorder]
+script = "scripts/screen_recorder.lua"
+type = "scripted"

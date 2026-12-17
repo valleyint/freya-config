@@ -26,7 +26,8 @@ add_newline = false
 
 [os]
 disabled = false
-style = "fg:blue"
+style = "fg:blue bg:Pink"
+format = "[ $symbol ]($style)"
 
 [os.symbols]
 Windows = ""

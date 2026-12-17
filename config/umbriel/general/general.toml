@@ -4,6 +4,7 @@
 
 autostart = [
     "noctalia",
+#    "sh -c 'NOCTALIA_CONFIG_HOME=$HOME/freya-conf-v2/config/noctalia/v2 noctalia'"
 #    "kitty"
 ]
 

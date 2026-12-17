@@ -1,0 +1,8 @@
+[osd]
+background_opacity = 0.5
+offset_y = 5.0
+orientation = "vertical"
+position = "top_center"
+position_vertical = "center_right"
+
+#TODO fine tune

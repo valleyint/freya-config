@@ -1,0 +1,6 @@
+[widget.workspaces]
+color = "primary"
+colorize_icons = true
+hide_when_empty = true
+label_source = "id"
+occupied_color = "secondary"

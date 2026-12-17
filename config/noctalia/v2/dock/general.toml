@@ -1,0 +1,5 @@
+[dock]
+auto_hide = true
+colorize_icons = true
+position = "right"
+show_dots = true

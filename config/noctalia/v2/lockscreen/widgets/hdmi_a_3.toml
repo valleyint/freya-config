@@ -1,0 +1,13 @@
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000008]
+box_height = 320.0
+box_width = 320.0
+cx = 1456.0
+cy = 268.0000305175781
+output = "HDMI-A-3"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "fancy_audio_visualizer"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000008.settings]
+background = false

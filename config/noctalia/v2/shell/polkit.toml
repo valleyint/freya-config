@@ -1,0 +1,3 @@
+[shell]
+polkit_agent = true
+polkit_colorize_icons = true

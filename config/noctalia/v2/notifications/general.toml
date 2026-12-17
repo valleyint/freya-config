@@ -1,0 +1,8 @@
+[notification]
+background_opacity = 0.5
+colorize_icons = true
+
+layer = "overlay"
+position = "top_center"
+
+#TODO fine tune
