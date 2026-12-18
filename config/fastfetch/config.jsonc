@@ -1,30 +1,163 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "display": {
+    "separator": "  ",
+    "size": {
+      "binaryPrefix": "iec",
+      "maxPrefix": "GB",
+      "ndigits": 1
+    },
+    "percent": {
+      "type": ["num", "num-color"],
+      "color": {
+        "green": "#C76CF5",
+        "yellow": "#FCE38A",
+        "red": "#FD8BA8"
+      }
+    }
+  },
   "modules": [
-    "title",
-    "separator",
-    "os",
-    "host",
-    "bootmgr",
-    "kernel",
-    "uptime",
-    "packages",
-    "shell",
-    "display",
-    "de",
-    "wm",
-    "wmtheme",
-    "theme",
-    "terminal",
-    "terminalfont",
-    "cpu",
-    "gpu",
-    "board",
-    "loadavg",
-    "memory",
-    "disk",
-    "localip",
+    {
+      "type": "title",
+      "format": "  {##5BCEFA}{user-name}{##F5F5F7}@{##F5A9B8}{host-name}{#}"
+    },
+    {
+      "type": "custom",
+      "format": "{##5BCEFA}╭─ S{##82C4E8}yste{##A8BBD7}m ──{##CEB2C7}───{##F5A9B8}────{##F5C2CF}────{##F5DCE3}───{##F5F5F7}────{##F5DCE3}───{##F5C2CF}────{##F5A9B8}────{##CEB2C7}───{##A8BBD7}────{##82C4E8}────{##5BCEFA}───╮{#}"
+    },
+    {
+      "type": "command",
+      "key": "\u001b[38;2;130;196;232m│ \u001b[38;2;91;206;250mKernel  \u001b[45C\u001b[38;2;130;196;232m│\u001b[0m\u001b[46D",
+      "outputColor": "#5BCEFA",
+      "text": "s=$(uname -s); r=$(uname -r); v=${r%%-*}; case \"$s:$r\" in Linux:*-lts*) echo \"Linux LTS $v\" ;; Linux:*-zen*) echo \"Linux Zen $v\" ;; Linux:*-hardened*) echo \"Linux Hardened $v\" ;; Linux:*-cachyos*) echo \"Linux CachyOS $v\" ;; Linux:*) echo \"Linux $v\" ;; *) echo \"$s $v\" ;; esac"
+    },
+    {
+      "type": "bootmgr",
+      "key": "\u001b[38;2;184;183;210m│ \u001b[38;2;91;206;250mBoot    \u001b[45C\u001b[38;2;184;183;210m│\u001b[0m\u001b[46D",
+      "outputColor": "#5BCEFA",
+      "format": "{firmware-name}"
+    },
+    {
+      "type": "command",
+      "key": "\u001b[38;2;245;169;184m│ \u001b[38;2;245;169;184mUptime  \u001b[45C\u001b[38;2;245;169;184m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5A9B8",
+      "text": "awk '{printf \"%d, %02d:%02d\\n\", int($1/86400), int(($1%86400)/3600), int(($1%3600)/60)}' /proc/uptime"
+    },
+    {
+      "type": "packages",
+      "key": "\u001b[38;2;245;245;247m│ \u001b[38;2;245;245;247mPackages\u001b[45C\u001b[38;2;245;245;247m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5F5F7",
+      "format": "{all}"
+    },
+    {
+      "type": "shell",
+      "key": "\u001b[38;2;245;245;247m│ \u001b[38;2;245;245;247mShell   \u001b[45C\u001b[38;2;245;245;247m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5F5F7",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "de",
+      "key": "\u001b[38;2;245;245;247m│ \u001b[38;2;245;245;247mDE      \u001b[45C\u001b[38;2;245;245;247m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5F5F7",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "wm",
+      "key": "\u001b[38;2;245;169;184m│ \u001b[38;2;245;169;184mWM      \u001b[45C\u001b[38;2;245;169;184m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5A9B8",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "wmtheme",
+      "key": "\u001b[38;2;245;169;184m│ \u001b[38;2;245;169;184mWM Theme\u001b[45C\u001b[38;2;245;169;184m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5A9B8",
+      "format": "{1}"
+    },
+    {
+      "type": "terminal",
+      "key": "\u001b[38;2;184;183;210m│ \u001b[38;2;91;206;250mTerminal\u001b[45C\u001b[38;2;184;183;210m│\u001b[0m\u001b[46D",
+      "outputColor": "#5BCEFA",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "terminalfont",
+      "key": "\u001b[38;2;130;196;232m│ \u001b[38;2;91;206;250mFont    \u001b[45C\u001b[38;2;130;196;232m│\u001b[0m\u001b[46D",
+      "outputColor": "#5BCEFA",
+      "format": "{name~0,-8}"
+    },
+    {
+      "type": "custom",
+      "format": "{##5BCEFA}╰───{##82C4E8}────{##A8BBD7}────{##CEB2C7}───{##F5A9B8}────{##F5C2CF}────{##F5DCE3}───{##F5F5F7}────{##F5DCE3}───{##F5C2CF}────{##F5A9B8}────{##CEB2C7}───{##A8BBD7}────{##82C4E8}────{##5BCEFA}───╯{#}"
+    },
     "break",
-    "colors"
+    {
+      "type": "custom",
+      "format": "{##E85D3F}╭─ H{##ED6B44}ardw{##F27A49}are {##F7884F}────{##FC9454}────{##FF9A56}────{##FEA66B}────{##FDB380}────{##FCC096}────{##FBCDAE}────{##F9D9C5}────{##F8E5DB}────{##F6EEEC}────{##F5F5F7}───╮{#}"
+    },
+    {
+      "type": "host",
+      "key": "\u001b[38;2;237;110;69m│ \u001b[38;2;232;93;63mHost    \u001b[45C\u001b[38;2;241;223;234m│\u001b[0m\u001b[46D",
+      "outputColor": "#E85D3F",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "\u001b[38;2;247;136;79m│ \u001b[38;2;255;154;86mDisplay \u001b[45C\u001b[38;2;235;190;216m│\u001b[0m\u001b[46D",
+      "outputColor": "#FF9A56",
+      "format": "{width}x{height} @ {refresh-rate}Hz"
+    },
+    {
+      "type": "command",
+      "key": "\u001b[38;2;255;154;86m│ \u001b[38;2;245;245;247mCPU     \u001b[45C\u001b[38;2;229;156;198m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5F5F7",
+      "text": "sed -n '/^model name/{s/^[^:]*:[[:space:]]*//; s/[0-9][0-9]*[a-z][a-z] Gen //g; s/(R)//g; s/(TM)//g; s/Core //g; s/ CPU @.*//; s/ [0-9]*-Core Processor//; s/ Processor//; s/ with Radeon.*//; s/  */ /g; s/ *$//; p; q;}' /proc/cpuinfo"
+    },
+    {
+      "type": "command",
+      "key": "\u001b[38;2;253;180;129m│ \u001b[38;2;245;245;247mGPU     \u001b[45C\u001b[38;2;224;123;179m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5F5F7",
+      "text": "for s in /sys/class/drm/card*-*/status; do [ \"$(cat \"$s\" 2>/dev/null)\" = connected ] || continue; c=${s#/sys/class/drm/}; c=${c%%-*}; awk -F= '/^PCI_SLOT_NAME=/{print $2}' \"/sys/class/drm/$c/device/uevent\" 2>/dev/null; done | sort -u | while read -r p; do lspci -s \"$p\" | sed 's/^[^:]*:[^:]*: //; s/ (rev [^)]*)//; s/.*\\[//; s/\\].*//'; done | paste -sd ', ' - | cut -c1-42"
+    },
+    {
+      "type": "memory",
+      "key": "\u001b[38;2;251;203;174m│ \u001b[38;2;245;245;247mMemory  \u001b[45C\u001b[38;2;215;108;166m│\u001b[0m\u001b[46D",
+      "outputColor": "#F5F5F7",
+      "format": "{used~0,-4} / {total~0,-4}"
+    },
+    {
+      "type": "loadavg",
+      "key": "\u001b[38;2;248;224;213m│ \u001b[38;2;224;123;179mLoad    \u001b[45C\u001b[38;2;206;90;152m│\u001b[0m\u001b[46D",
+      "outputColor": "#E07BB3"
+    },
+    {
+      "type": "localip",
+      "key": "\u001b[38;2;246;236;234m│ \u001b[38;2;196;66;138mLocal IP\u001b[45C\u001b[38;2;200;76;144m│\u001b[0m\u001b[46D",
+      "outputColor": "#C4428A",
+      "showPrefixLen": false,
+      "format": "{ipv4}"
+    },
+    {
+      "type": "custom",
+      "format": "{##F5F5F7}╰───{##F2E2EC}────{##EFCEE1}────{##ECBAD6}────{##E8A6CA}────{##E591BF}────{##E07BB3}────{##DC73AD}────{##D86BA7}────{##D462A1}────{##D05A9B}────{##CC5295}────{##C84A90}────{##C4428A}───╯{#}"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "{##FD8BA8}╭─ D{##FBA5BE}isks{##F9C0D2} ───{##F7DAE5}───{##F5F5F7}────{##E6C8F6}────{##D69AF6}───{##C76CF5}────{##D69AF6}───{##E6C8F6}────{##F5F5F7}────{##F7DAE5}───{##F9C0D2}────{##FBA5BE}────{##FD8BA8}───╮{#}"
+    },
+    {
+      "type": "disk",
+      "key": "\u001b[38;2;253;139;168m│ \u001b[s\u001b[53C│\u001b[u\u001b[38;2;199;108;245m{mountpoint~0,8}\u001b[u\u001b[8C",
+      "format": "{##C76CF5}{size-used~0,-4} / {size-total~0,-4} ({size-percentage}{##C76CF5}){#}"
+    },
+    {
+      "type": "custom",
+      "format": "{##FD8BA8}╰───{##FBA5BE}────{##F9C0D2}────{##F7DAE5}───{##F5F5F7}────{##E6C8F6}────{##D69AF6}───{##C76CF5}────{##D69AF6}───{##E6C8F6}────{##F5F5F7}────{##F7DAE5}───{##F9C0D2}────{##FBA5BE}────{##FD8BA8}───╯{#}"
+    },
+    {
+      "type": "colors",
+      "paddingLeft": 2,
+      "symbol": "circle"
+    }
   ]
 }
